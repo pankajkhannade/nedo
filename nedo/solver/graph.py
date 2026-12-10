@@ -265,7 +265,7 @@ class IterationGraph:
             try:
                 self._capture_body(warp_stream)
             finally:
-                wp.capture_end(stream=warp_stream)
+                self.wp_graph = wp.capture_end(stream=warp_stream)
         self.snapshot_source = None
 
     def _launch_finish(self):
