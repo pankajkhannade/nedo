@@ -189,8 +189,18 @@ nedo/
 
 The Divide and Truncate (DAT) implementation in `nedo/collision/` is adapted from [Newton](https://github.com/newton-physics/newton).
 
-The inference examples use assets from [Gaia](https://github.com/AnkaChan/Gaia), [D-LAYERS](https://github.com/ftbabi/D-LAYERS_ICCV2023), [Codim-IPC](https://github.com/ipc-sim/Codim-IPC), [Newton](https://github.com/newton-physics/newton), and [ContourCraft](https://github.com/dolorousrtur/ContourCraft). The pretrained checkpoint was trained on data from [HOOD](https://github.com/dolorousrtur/hood), [ContourCraft](https://github.com/dolorousrtur/ContourCraft), and [VTO-Dataset](https://github.com/isantesteban/vto-dataset).
+The pretrained checkpoint was trained on data from [HOOD](https://github.com/dolorousrtur/hood), [ContourCraft](https://github.com/dolorousrtur/ContourCraft), and [VTO-Dataset](https://github.com/isantesteban/vto-dataset).
+
+The inference examples incorporate assets from [Gaia](https://github.com/AnkaChan/Gaia), [D-LAYERS](https://github.com/ftbabi/D-LAYERS_ICCV2023), [Codim-IPC](https://github.com/ipc-sim/Codim-IPC), [Newton](https://github.com/newton-physics/newton), [HOOD](https://github.com/dolorousrtur/hood), and [ContourCraft](https://github.com/dolorousrtur/ContourCraft):
+
+- `squishy-ball`, `teapot-random`, `teapot-flat`: Gaia
+- `franka`: Newton
+- `rumba`, `kick`: Codim-IPC
+- `two-layers`: D-LAYERS
+- `basketball`, `breakdancing`, `jump`, `ballet`: garments from D-LAYERS and HOOD; body motions from D-LAYERS, HOOD, and ContourCraft (originally CMU MoCap sequences in AMASS), with SMPL body meshes
+
+Thanks to the authors of the projects above.
 
 ## License
 
-This repository is licensed under [Apache License 2.0](LICENSE).
+NeDO is licensed under [Apache License 2.0](LICENSE).
